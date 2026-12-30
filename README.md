@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Laíse Rimes Benati!👋
 
-<!--
-**laiserimesbenati/laiserimesbenati** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 ADS student at Faculdade Descomplica.
 
-Here are some ideas to get you started:
+💻 Currently learning programming and building my knowledge in software development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Technologies I'm learning:
+- HTML
+- CSS
+- JavaScript
+- Programming Logic
+
+🎯 Interested in Back-end Development.
+
+🚀 Looking for an opportunity to start my career in software development and grow as a developer.
+
