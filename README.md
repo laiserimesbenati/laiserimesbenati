@@ -1,16 +1,21 @@
-# Hi, I'm Laíse Rimes Benati!👋
+# Hi, I'm Laíse Rimes Benati! 👋
 
-🎓 ADS student at Faculdade Descomplica.
+🎓 Future Data Science student at UNISUAM (starting March 2027).
 
-💻 Currently learning programming and building my knowledge in software development.
+💻 Career transition into the Data field, currently developing my skills in data analysis, organization, and visualization.
 
-🌱 Technologies I'm learning:
-- HTML
-- CSS
-- JavaScript
-- Programming Logic
+📊 **Currently learning and practicing:**
+- Microsoft Excel
+- Google Sheets
+- Data Analysis
+- Data Organization and Cleaning
+- Data Visualization
 
-🎯 Interested in Back-end Development.
+🌱 I'm building practical projects to improve my technical skills and develop my portfolio in Data.
 
-🚀 Looking for an opportunity to start my career in software development and grow as a developer.
+🎯 **Career Goal:** Seeking an internship opportunity in Data Analysis to gain professional experience and grow in the field.
+
+📫 **Contact:** laiserimes@gmail.com
+
+🔗 **[My Portfolio](https://laiserimesbenati.github.io/meu-primeiro-portfolio/)**
 
